@@ -114,6 +114,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property enhanceable (base name: "enhanceable")', function() {
+      // uncomment below and update the code to test the property enhanceable
+      //var instance = new dofusdude.ListItem();
+      //expect(instance).to.be();
+    });
+
     it('should have the property pods (base name: "pods")', function() {
       // uncomment below and update the code to test the property pods
       //var instance = new dofusdude.ListItem();

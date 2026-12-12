@@ -121,6 +121,9 @@ class AlmanaxWebhook {
         if (!Array.isArray(data['intervals'])) {
             throw new Error("Expected the field `intervals` to be an array in the JSON data but got " + data['intervals']);
         }
+        if (data['weekly_weekday'] !== undefined && data['weekly_weekday'] !== null && !["sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"].includes(data['weekly_weekday'] instanceof String ? data['weekly_weekday'].valueOf() : data['weekly_weekday'])) {
+            throw new Error("Invalid enum value for field `weekly_weekday`: " + data['weekly_weekday']);
+        }
         // ensure the json data is a string
         if (data['weekly_weekday'] && !(typeof data['weekly_weekday'] === 'string' || data['weekly_weekday'] instanceof String)) {
             throw new Error("Expected the field `weekly_weekday` to be a primitive type in the JSON string but got " + data['weekly_weekday']);

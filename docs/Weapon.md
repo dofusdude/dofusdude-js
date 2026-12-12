@@ -9,6 +9,7 @@ Name | Type | Description | Notes
 **description** | **String** |  | [optional] 
 **type** | [**TranslatedId**](TranslatedId.md) |  | [optional] 
 **isWeapon** | **Boolean** | always true when the item is a weapon. Many fields are now available. Always check for this flag first when getting single equipment items. | [optional] 
+**enhanceable** | **Boolean** | Whether smithmagic can modify the item, from the game&#39;s own item flag (ItemFlags.Enhanceable). | [optional] 
 **level** | **Number** |  | [optional] 
 **pods** | **Number** |  | [optional] 
 **imageUrls** | [**Images**](Images.md) |  | [optional] 

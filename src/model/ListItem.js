@@ -83,6 +83,9 @@ class ListItem {
             if (data.hasOwnProperty('is_weapon')) {
                 obj['is_weapon'] = ApiClient.convertToType(data['is_weapon'], 'Boolean');
             }
+            if (data.hasOwnProperty('enhanceable')) {
+                obj['enhanceable'] = ApiClient.convertToType(data['enhanceable'], 'Boolean');
+            }
             if (data.hasOwnProperty('pods')) {
                 obj['pods'] = ApiClient.convertToType(data['pods'], 'Number');
             }
@@ -220,6 +223,12 @@ ListItem.prototype['effects'] = undefined;
  * @member {Boolean} is_weapon
  */
 ListItem.prototype['is_weapon'] = undefined;
+
+/**
+ * Whether smithmagic can modify the item, from the game's own item flag (ItemFlags.Enhanceable). Only present when requested with fields[item]=enhanceable.
+ * @member {Boolean} enhanceable
+ */
+ListItem.prototype['enhanceable'] = undefined;
 
 /**
  * @member {Number} pods

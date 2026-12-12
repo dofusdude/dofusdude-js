@@ -100,6 +100,9 @@ class CreateTwitterWebhook {
         if (!Array.isArray(data['subscriptions'])) {
             throw new Error("Expected the field `subscriptions` to be an array in the JSON data but got " + data['subscriptions']);
         }
+        if (data['format'] !== undefined && !["discord"].includes(data['format'] instanceof String ? data['format'].valueOf() : data['format'])) {
+            throw new Error("Invalid enum value for field `format`: " + data['format']);
+        }
         // ensure the json data is a string
         if (data['format'] && !(typeof data['format'] === 'string' || data['format'] instanceof String)) {
             throw new Error("Expected the field `format` to be a primitive type in the JSON string but got " + data['format']);
