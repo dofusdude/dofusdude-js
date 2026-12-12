@@ -69,6 +69,9 @@ class Weapon {
             if (data.hasOwnProperty('is_weapon')) {
                 obj['is_weapon'] = ApiClient.convertToType(data['is_weapon'], 'Boolean');
             }
+            if (data.hasOwnProperty('enhanceable')) {
+                obj['enhanceable'] = ApiClient.convertToType(data['enhanceable'], 'Boolean');
+            }
             if (data.hasOwnProperty('level')) {
                 obj['level'] = ApiClient.convertToType(data['level'], 'Number');
             }
@@ -204,6 +207,12 @@ Weapon.prototype['type'] = undefined;
  * @member {Boolean} is_weapon
  */
 Weapon.prototype['is_weapon'] = undefined;
+
+/**
+ * Whether smithmagic can modify the item, from the game's own item flag (ItemFlags.Enhanceable).
+ * @member {Boolean} enhanceable
+ */
+Weapon.prototype['enhanceable'] = undefined;
 
 /**
  * @member {Number} level

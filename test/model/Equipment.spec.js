@@ -84,6 +84,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property enhanceable (base name: "enhanceable")', function() {
+      // uncomment below and update the code to test the property enhanceable
+      //var instance = new dofusdude.Equipment();
+      //expect(instance).to.be();
+    });
+
     it('should have the property level (base name: "level")', function() {
       // uncomment below and update the code to test the property level
       //var instance = new dofusdude.Equipment();
